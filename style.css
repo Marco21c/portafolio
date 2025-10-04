@@ -137,8 +137,54 @@ header{
     transform: translateX(5px);
 }
 
-
-
+.section-two{
+    height: 100%;
+    width: 100%;
+    min-height: 100vh;
+    position: relative;
+    align-items: center;
+    padding: 28px 8%;
+}
+.section-two h1{
+    text-align: center;
+    margin-top:25px;
+    font-size: 3em;
+}
+.list-card{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    align-items: center;
+    gap:2rem;
+    padding-top: 3em;
+    
+}
+.card-content{
+    text-align: center;
+}
+.card-content h3{
+    font-size: 1.6em;
+    padding: 6px;
+}
+.card-content p{
+    font-size: 1em;
+    padding: 8px;
+    margin-bottom:40px;
+    margin-top: 10px;
+}
+.card-content a{
+    font-size: 1.4em;
+    background-color: rgb(21, 30, 72);
+    padding: 15px;
+    margin-top: 20px;
+    font-weight: bold;
+    border-radius: 10%;
+}
+.card-content a:hover{
+   background-color: #313449;
+}
+.list-card img{
+  height: 13rem;
+}
 /* media 1040 px*/
 @media (max-width: 1040px) {
 .iconos {
@@ -210,5 +256,9 @@ header{
     }
     .hero-text a{
         margin-bottom: 30px;
+    }
+    .list-card{
+    display: grid;
+    grid-template-columns: 1fr ;;
     }
 }
